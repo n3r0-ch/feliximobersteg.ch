@@ -8,7 +8,7 @@ excerpt: Kontaktinformationen
 Hast du Fragen, Anmerkungen oder ein anderes Anliegen. Dann erreichst du mich unter den folgenden Angaben:
 
 Felix Imobersteg \
-<a href="https://maps.app.goo.gl/uEhXN2t6Y9kEta866">Allmendstrasse 3A<br>
+<a href="https://maps.app.goo.gl/G6yBneQJWvqEsuwh9">Allmendstrasse 3A<br>
 3600 Thun </a>
 
 📧 [mail@feliximobersteg.ch](mailto:mail@feliximobersteg.ch) \
