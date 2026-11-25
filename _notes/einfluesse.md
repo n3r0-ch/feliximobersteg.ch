@@ -19,7 +19,6 @@ Die Liste wäre zu lang, um alle aufzuführen. Ich möchte aber das teilen, was 
 
 * **Reiki**: Arbeit mit der universellen Lebensenergie
 * **Raumarbeit**: Halten von kohärenten Räumen
-* **Metaphysische Impulsarbeit**: Gezielter Anstoss von Prozessen
 * **Schamanismus**: Interaktion mit der unsichtbaren Welt
 * **Klangarbeit**: Das Universum ist Klang
 
