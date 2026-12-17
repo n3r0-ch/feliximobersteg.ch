@@ -4,7 +4,7 @@ excerpt: Erinnerung an die Ganzheit deines Wesens
 ---
 
 Im Raum der Heilung öffnet sich ein Feld, in welchem das, was in Bewegung kommen möchte, sanft in den Fluss findet. Es geht nicht so sehr um das Machen, sondern um ein stilles Sein, bei dem sich die natürliche Intelligenz des Lebens frei entfalten kann. \
-Es entsteht ein Resonanzfeld tiefster Präsenz und Ruhe. Darin dürfen sich Körper, Geist und Seele in ihrem ureigenen Tempo neu ordnen. Alles entsteht ganz aus dem Moment heraus.
+Es entsteht ein Resonanzfeld tiefster Präsenz und Ruhe. Darin dürfen sich Körper, Seele und Geist in ihrem ureigenen Tempo neu ordnen. Alles entsteht ganz aus dem Moment heraus.
 
 Jede Sitzung ist einzigartig. Ich sehe mich nicht als Heiler, sondern lediglich als Begleiter und Hüter des Raums, in dem Heilung geschehen darf. In diesem arbeite ich intuitiv mit feinstofflicher Energie, klärenden Worten und vereinzelt Klang. Währenddessen kann sich die allem zugrunde liegende Harmonie neu ordnen. Alles, was sich vollendet hat, darf weiterziehen. Der eigentliche Heiler ist das Bewusstsein selbst: In ihm findet sich die Balance deines individuellen Wesens neu.
 
