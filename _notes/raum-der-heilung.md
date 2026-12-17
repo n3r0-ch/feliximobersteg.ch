@@ -10,7 +10,7 @@ Jede Sitzung ist einzigartig. Ich sehe mich nicht als Heiler, sondern lediglich 
 
 Während der Sitzung liegst du vollständig bekleidet auf einer Liege. Ich arbeite situativ berührungslos oder mit sanfter Berührung an deinem Körper. Du musst dabei nichts tun. Möglicherweise zeigen sich Emotionen oder innere Bilder. Diese darfst du uneingeschränkt wahrnehmen und zulassen. Sollte etwas unangenehm für dich sein, lade ich dich ein, dies jederzeit mitzuteilen.
 
-Es ist mir ein Anliegen, deine Integration auch nach dem Termin zu unterstützen. Ich gebe dir deshalb oft eine kurze Anregung mit, wie du das neue Lebensgefühl im Alltag verankern kannst. Es steht dir natürlich frei, was du davon ausprobieren möchtest.
+Es ist mir ein Anliegen, deine Integration auch nach dem Termin zu unterstützen. Ich gebe dir deshalb oft eine kurze Anregung mit, wie du dein Gleichgewicht im Alltag stärken kannst. Es steht dir natürlich frei, was du davon ausprobieren möchtest.
 
 Die Sitzungen biete ich auf [[Spenden|Spendenbasis]] an. Du bist eingeladen, zu geben, was sich für dich stimmig und angemessen anfühlt. \
 Der Raum der Heilung findet in [[Kontakt|meinem Zuhause]] im Zentrum von Thun statt. Nach Absprache sind gelegentlich auch andere Orte oder Fernbehandlungen möglich.
