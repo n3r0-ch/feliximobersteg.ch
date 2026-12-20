@@ -16,7 +16,7 @@ dev: ## Run development server
 	wait
 
 .PHONY: build
-build: ## Install project dependencies
+build: ## Build site
 	bundle exec jekyll build --trace
 
 .PHONY: expose
