@@ -6,6 +6,7 @@ include:
 exclude:
   - 'cspell.json'
   - '*.code-workspace'
+  - 'CONTENT_LICENSE.md'
   - 'LICENSE'
   - 'Makefile'
   - 'README.md'
@@ -20,7 +21,6 @@ use_html_extension:  false
 open_external_links_in_new_tab: true
 
 permalink:            /:slug/
-relative_permalinks: false
 
 plugins:
   - jekyll-last-modified-at
