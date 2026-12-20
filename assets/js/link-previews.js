@@ -84,7 +84,7 @@
       }
 
       const titleEl = doc.querySelector('h1');
-      const contentEl = doc.querySelector('content');
+      const contentEl = doc.querySelector('.content');
       if (!titleEl || !contentEl) {
         return;
       }

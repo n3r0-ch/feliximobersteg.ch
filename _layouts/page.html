@@ -8,12 +8,12 @@ layout: default
   </div>
 
   <div id="page-entry-container">
-    <content>
+    <div class="content">
       {{ content }}
-    </content>
+    </div>
 
     {% if page.show_sidebar != false and page.backlinks.size > 0 %}
-      <side class="sidebar hide-in-print">
+      <aside class="sidebar hide-in-print">
         <div class="backlink-list">
         {% for backlink in page.backlinks %}
           <div class="backlink-box">
@@ -22,7 +22,7 @@ layout: default
           </div>
         {% endfor %}
         </div>
-      </side>
+      </aside>
     {% endif %}
   </div>
 </article>
