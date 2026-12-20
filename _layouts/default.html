@@ -4,7 +4,32 @@
   <body>
     <nav>{% include nav.html %}</nav>
     <div class="wrapper">
-      <main>{{ content }}</main>
+      <main>
+        <article>
+          <div>
+            <h1>{{ page.title }}</h1>
+          </div>
+
+          <div id="page-entry-container">
+            <div class="content">
+              {{ content }}
+            </div>
+
+            {% if page.show_sidebar != false and page.backlinks.size > 0 %}
+              <aside class="sidebar hide-in-print">
+                <div class="backlink-list">
+                {% for backlink in page.backlinks %}
+                  <div class="backlink-box">
+                  <a class="internal-link" href="{{ backlink.url }}{%- if site.use_html_extension -%}.html{%- endif -%}">{{ backlink.title }}</a><br>
+                  <div class="backlink-excerpt">{{ backlink.excerpt | strip_html | truncatewords: 20 }}</div>
+                  </div>
+                {% endfor %}
+                </div>
+              </aside>
+            {% endif %}
+          </div>
+        </article>
+      </main>
       <footer>{% include footer.html %}</footer>
     </div>
 

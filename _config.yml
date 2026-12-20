@@ -43,7 +43,6 @@ defaults:
   - scope:
       path: "_pages/**/*.md"
     values:
-      layout: "page"
       permalink: /:basename/
       show_sidebar: true
       show_in_sidebar: true
