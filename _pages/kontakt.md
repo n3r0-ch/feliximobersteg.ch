@@ -3,6 +3,7 @@ title: Kontakt
 permalink: /kontakt/
 show_cc_license: false
 excerpt: Kontaktinformationen
+show_in_sidebar: false
 ---
 
 Hast du Fragen, Anmerkungen oder ein anderes Anliegen. Dann erreichst du mich unter den folgenden Angaben:
