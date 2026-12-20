@@ -2,6 +2,8 @@
 title: Datenschutzerklärung
 permalink: /datenschutz/
 show_cc_license: false
+show_sidebar: false
+show_in_sidebar: false
 excerpt: Erklärungen zum Datenschutz
 ---
 

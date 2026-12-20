@@ -35,11 +35,6 @@ sass:
   sass_dir:          _sass
   style:            :compressed
 
-collections:
-  notes:
-    output: true
-    permalink: /:slug/
-
 defaults:
   - scope:
       path: "**/*"
@@ -47,10 +42,9 @@ defaults:
       layout: "default"
       show_cc_license: true
   - scope:
-      path: "_notes/**/*.md"
-    values:
-      layout: "note"
-  - scope:
       path: "_pages/**/*.md"
     values:
       layout: "page"
+      permalink: /:basename/
+      show_sidebar: true
+      show_in_sidebar: true

@@ -4,6 +4,8 @@ id: home
 permalink: /
 excerpt: Eingang der Webseite
 show_cc_license: false
+show_sidebar: false
+show_in_sidebar: false
 ---
 
 Diese Webseite wächst wie ein digitaler Garten. Neue Inhalte spriessen wie junge Triebe, während ältere manchmal verblühen. Manche [[Seitenübersicht|Seiten]] entstehen frisch, andere verschwinden wieder.
