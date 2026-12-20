@@ -144,10 +144,7 @@ nav {
 
   .title-link {
     border-bottom: none;
-  }
-
-  .link-list {
-    font-size: 0.9em;
+    text-decoration: none;
   }
 }
 
@@ -186,12 +183,27 @@ content {
   }
 }
 
+.sidebar {
+  font-size: 0.9em;
+  padding-top: 1.6em;
+}
+
+.backlink-list {
+  display: grid;
+  grid-gap: 1em;
+  grid-template-columns: 1fr;
+}
+
 .backlink-box {
   background: $color-box-background;
   padding: 1em;
   border-radius: $border-radius;
   text-align: left;
   hyphens: auto;
+}
+
+.backlink-excerpt {
+  font-size: 0.9em;
 }
 
 center {
