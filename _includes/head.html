@@ -42,11 +42,11 @@
   <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
   {% endif %}
 
-  <meta property="article:author" content="https://feliximobersteg.ch">
-  <meta property="og:url" content="https://feliximobersteg.ch{{ page.url }}" />
+  <meta property="article:author" content="{{ site.url }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
 
   {% if page.image %}
-  <meta property="og:image" content="https://feliximobersteg.ch{{ page.image }}">
+  <meta property="og:image" content="{{ site.url }}{{ page.image }}">
   {% else %}
     {% assign first_img = nil %}
     {% assign img_parts = page.content | split: '<img ' %}
@@ -63,7 +63,7 @@
       {% if first_img contains '://' %}
         {% assign og_image = first_img %}
       {% else %}
-        {% assign og_image = 'https://feliximobersteg.ch' | append: first_img %}
+        {% assign og_image = site.url | append: first_img %}
       {% endif %}
       <meta property="og:image" content="{{ og_image }}">
     {% endif %}
