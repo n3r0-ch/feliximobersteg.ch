@@ -14,6 +14,14 @@ module Jekyll
       content = files.sort.map { |f| File.binread(f) }.join
       "#{input}?v=#{Digest::MD5.hexdigest(content)}"
     end
+
+    def bust_file_cache(input)
+      site = @context.registers[:site]
+      file_path = File.join(site.source, input.sub(%r{\A/}, ''))
+      return input unless File.file?(file_path)
+
+      "#{input}?v=#{Digest::MD5.hexdigest(File.binread(file_path))}"
+    end
   end
 end
 
